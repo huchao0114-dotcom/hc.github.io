@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Industrial rotary actuator product render</title>
+  <desc id="desc">A restrained metallic ring-shaped rotary actuator visual for a static product launch page.</desc>
+  <defs>
+    <linearGradient id="body" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#eef2f0"/>
+      <stop offset="0.48" stop-color="#8d9995"/>
+      <stop offset="1" stop-color="#343d3a"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#1b2320"/>
+      <stop offset="0.58" stop-color="#56615d"/>
+      <stop offset="1" stop-color="#121816"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".68"/>
+      <stop offset=".46" stop-color="#c8d0cc" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#121715" stop-opacity=".62"/>
+    </linearGradient>
+    <radialGradient id="shade" cx=".44" cy=".34" r=".66">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".38"/>
+      <stop offset=".52" stop-color="#8d9995" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#000000" stop-opacity=".28"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="38" stdDeviation="34" flood-color="#000000" flood-opacity=".32"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="none"/>
+  <g transform="translate(122 62)" filter="url(#softShadow)">
+    <ellipse cx="560" cy="404" rx="395" ry="330" fill="#111715" opacity=".38"/>
+    <path d="M268 140h450c126 0 228 102 228 228v86c0 126-102 228-228 228H268C142 682 40 580 40 454v-86C40 242 142 140 268 140Z" fill="url(#body)"/>
+    <path d="M316 178h354c116 0 210 94 210 210v46c0 116-94 210-210 210H316c-116 0-210-94-210-210v-46c0-116 94-210 210-210Z" fill="url(#edge)" opacity=".66"/>
+    <circle cx="493" cy="410" r="292" fill="#dce2df"/>
+    <circle cx="493" cy="410" r="292" fill="url(#shade)"/>
+    <circle cx="493" cy="410" r="210" fill="#f7f9f8" opacity=".9"/>
+    <circle cx="493" cy="410" r="163" fill="url(#inner)"/>
+    <circle cx="493" cy="410" r="94" fill="#090d0c"/>
+    <circle cx="493" cy="410" r="61" fill="#222b28"/>
+    <circle cx="493" cy="410" r="38" fill="#0b100e"/>
+    <g fill="#2a322f">
+      <circle cx="493" cy="154" r="16"/>
+      <circle cx="493" cy="666" r="16"/>
+      <circle cx="237" cy="410" r="16"/>
+      <circle cx="749" cy="410" r="16"/>
+      <circle cx="312" cy="229" r="14"/>
+      <circle cx="674" cy="229" r="14"/>
+      <circle cx="312" cy="591" r="14"/>
+      <circle cx="674" cy="591" r="14"/>
+    </g>
+    <g fill="#eef3f0" opacity=".72">
+      <circle cx="489" cy="150" r="5"/>
+      <circle cx="489" cy="662" r="5"/>
+      <circle cx="233" cy="406" r="5"/>
+      <circle cx="745" cy="406" r="5"/>
+      <circle cx="308" cy="225" r="4"/>
+      <circle cx="670" cy="225" r="4"/>
+      <circle cx="308" cy="587" r="4"/>
+      <circle cx="670" cy="587" r="4"/>
+    </g>
+    <path d="M735 202h74c50 0 91 41 91 91v235c0 50-41 91-91 91h-74c76-45 128-122 128-210s-52-165-128-207Z" fill="#27302d" opacity=".92"/>
+    <path d="M786 238h18c31 0 56 25 56 56v232c0 31-25 56-56 56h-18c34-48 54-108 54-172s-20-124-54-172Z" fill="#111715" opacity=".55"/>
+    <path d="M159 308c37-78 116-132 207-132h119" fill="none" stroke="#ffffff" stroke-opacity=".42" stroke-width="8" stroke-linecap="round"/>
+    <path d="M755 612c-49 39-112 62-180 62H434" fill="none" stroke="#ffffff" stroke-opacity=".2" stroke-width="7" stroke-linecap="round"/>
+    <path d="M102 720h760" stroke="#2a7d78" stroke-width="2" stroke-opacity=".36"/>
+    <path d="M102 748h560" stroke="#315f8f" stroke-width="2" stroke-opacity=".28"/>
+  </g>
+</svg>

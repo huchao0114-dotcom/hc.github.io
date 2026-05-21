@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Research and education icon">
+  <path d="M22 12h20M27 12v15L15 49a5 5 0 0 0 4 8h26a5 5 0 0 0 4-8L37 27V12" fill="none" stroke="#111715" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 42h16" fill="none" stroke="#2a7d78" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="30" cy="48" r="2" fill="#315f8f"/>
+  <circle cx="38" cy="52" r="2" fill="#315f8f"/>
+</svg>

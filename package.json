@@ -1,0 +1,10 @@
+{
+  "name": "erob110-hd-launch-page",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pure static eRob 110I robot joint product launch page.",
+  "scripts": {
+    "serve": "python3 -m http.server 8080 --bind 127.0.0.1",
+    "serve:npx": "npx serve . -l 8080"
+  }
+}

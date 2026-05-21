@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Industrial automation icon">
+  <rect x="10" y="36" width="44" height="14" rx="3" fill="none" stroke="#111715" stroke-width="3"/>
+  <path d="M16 36V22h14v14M34 36V16h14v20" fill="none" stroke="#2a7d78" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M15 50v7M49 50v7M20 29h6M38 23h6" fill="none" stroke="#315f8f" stroke-width="3" stroke-linecap="round"/>
+</svg>
